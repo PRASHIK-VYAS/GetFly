@@ -1,0 +1,7 @@
+.env
+backend-intern-task/.env
+backend-intern-task/node_modules/
+backend-intern-task/npm-debug.log
+backend-intern-task/.DS_Store
+backend-intern-task/*.log
+backend-intern-task/.eslintcache
